@@ -13,6 +13,7 @@ systemctl --user start swayosd &
 systemctl --user start xwayland-satellite &
 
 # --- bar + notifications ---
+swaylock &
 waybar -c ~/.config/mango/config.jsonc &
 mako &
 

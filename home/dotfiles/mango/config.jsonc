@@ -3,11 +3,12 @@
   "layer": "top",
   "position": "top",
   "spacing": 0,
-  "margin": 0,
+  "margin": 1,
   "height": 26,
-  //"width": 1200,
+  "width": 1000,
   "modules-left": [
     "mango/workspaces",
+    "custom/sep",
     "mango/layout"
   ],
   "modules-center": [
